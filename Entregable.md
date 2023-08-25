@@ -41,3 +41,5 @@ El alcance del proyecto abarca el diseño y desarrollo de una plataforma intuiti
 ## - C2 - Contenedores
 ![C2 - Contenedores](https://github.com/bened18/sbgameshop/assets/37964425/1a0b8355-7b0c-4c4b-9c11-d762c3037e3d)
 
+#5. Lo que se viene a futuro
+La aplicación se construirá utilizando el marco de desarrollo Django y se desplegará inicialmente utilizando la base de datos SQLite3, con una futura migración a PostgreSQL.
