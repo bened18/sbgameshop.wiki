@@ -7,3 +7,8 @@ El proyecto SBGAMESHOP tiene como objetivo desarrollar una aplicación web de co
 - Benjamin Eduardo De La Torre Rojas
 - Juan Felipe Ortiz Salgado
 - Sebastián Marín Gallego
+
+### Paginas principales:
+- [Entregable](https://github.com/bened18/sbgameshop/wiki/Entregable)
+- [Guía de estilo de programación](https://github.com/bened18/sbgameshop/wiki/Gu%C3%ADa-de-estilo-de-programaci%C3%B3n)
+- [Reglas de programación](https://github.com/bened18/sbgameshop/wiki/Reglas-de-programaci%C3%B3n)
