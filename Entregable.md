@@ -1,5 +1,5 @@
 # 1. Logo equipo
-![Uploading Logo_SBGAMESHOP_sin_fondo.png…]()
+![Logo_SBGAMESHOP_sin_fondo](https://github.com/bened18/sbgameshop/assets/37964425/cad9271e-a6bf-4c0c-8f48-3e5ad08484eb)
 
 # 2. Modelo verbal definitivo
 Proyecto SBGAMESHOP: Plataforma de Comercio Electrónico para Productos de Videojuegos
