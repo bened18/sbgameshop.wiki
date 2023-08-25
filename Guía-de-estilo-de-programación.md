@@ -1,6 +1,6 @@
 Esta guía establece los estándares de estilo de codificación para el desarrollo de SBGAMESHOP. El objetivo es mantener un código limpio, legible y coherente para mejorar la colaboración y la mantenibilidad del proyecto.
 
-1. **Convenciones Generales:**
+1.  **Convenciones Generales:**
 
      Utiliza espacios en lugar de tabulaciones para la indentación. Usa 4 espacios por nivel de indentación.
      Limita cada línea a 79 caracteres para mejorar la legibilidad.
