@@ -1,7 +1,16 @@
-# Welcome to the sbgameshop wiki!
+# Bienvenido a la wiki de sbgameshop!
 
 ## Descripción:
-El proyecto SBGAMESHOP tiene como objetivo desarrollar una aplicación web de comercio electrónico que permita a los usuarios explorar y adquirir una amplia gama de productos relacionados con videojuegos, como consolas, controles, videojuegos y accesorios. La aplicación se construirá utilizando el marco de desarrollo Django y se desplegará inicialmente utilizando la base de datos SQLite, con una futura migración a PostgreSQL.
+SBGAMESHOP se ha convertido en la plataforma líder para entusiastas de los videojuegos que buscan productos de alta calidad y accesorios relacionados. Nuestra visión es ofrecer una experiencia de compra en línea excepcional, permitiendo a los usuarios explorar, seleccionar y adquirir productos de videojuegos de manera conveniente y emocionante.
+
+## Lo que nos caracteriza:
+- Experiencia de Compra Inigualable
+- Variedad y Calidad de Productos
+- Personalización y Registro
+- Gestión de Carrito y Pedidos Simplificada:
+- Comunidad y Recursos
+- Crecimiento Continuo
+- Impacto Positivo
 
 ## Integrantes
 - Benjamin Eduardo De La Torre Rojas
