@@ -5,7 +5,15 @@
 Proyecto SBGAMESHOP: Plataforma de Comercio Electrónico para Productos de Videojuegos
 
 ### Descripción: 
-El proyecto SBGAMESHOP tiene como objetivo desarrollar una aplicación web de comercio electrónico que permita a los usuarios explorar y adquirir una amplia gama de productos relacionados con videojuegos, como consolas, controles, videojuegos y accesorios. La aplicación se construirá utilizando el marco de desarrollo Django y se desplegará inicialmente utilizando la base de datos SQLite, con una futura migración a PostgreSQL. 
+SBGAMESHOP es la plataforma líder para entusiastas de videojuegos. Ofrecemos una experiencia de compra intuitiva con productos de calidad, desde consolas hasta accesorios. Con un registro personalizado, los usuarios gestionan fácilmente carritos y pedidos. SBGAMESHOP no solo es una tienda, sino una comunidad en línea que conecta a los jugadores.
+
+- Crecimiento Constante:
+Evolucionamos con la industria de videojuegos, agregando funciones emocionantes y ampliando nuestro catálogo para una experiencia siempre fresca y emocionante.
+
+- Impacto Positivo:
+Más que una tienda, SBGAMESHOP enriquece la vida de los jugadores al ser una plataforma confiable y emocionante para explorar el mundo de los videojuegos.
+
+En resumen, SBGAMESHOP es tu lugar principal para productos de videojuegos. Queremos ser un estándar de excelencia en compras en línea, brindando una experiencia impactante que contribuya positivamente a la cultura de los videojuegos.
 
 ### Alcance del Proyecto: 
 El alcance del proyecto abarca el diseño y desarrollo de una plataforma intuitiva y fácil de usar que brinde a los usuarios una experiencia de compra en línea similar a la de reconocidas plataformas como Amazon y Mercado Libre. Los usuarios podrán navegar por la tienda y visualizar todos los productos disponibles sin necesidad de registro. Una vez registrados, podrán agregar productos a un carrito de compras, gestionar su carrito y realizar pedidos. El proyecto se centrará en la funcionalidad esencial de compra y gestión de pedidos, dejando espacio para futuras expansiones y mejoras. 
