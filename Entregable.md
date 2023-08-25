@@ -32,7 +32,7 @@ El alcance del proyecto abarca el diseño y desarrollo de una plataforma intuiti
 # 3. Diagrama de clases
 ![Class Diagram](https://github.com/bened18/sbgameshop/assets/37964425/003da44e-33d7-464d-ac31-56dc07a7c84a)
 
-#4. Diagramas de arquitectura
+# 4. Diagramas de arquitectura
 
 ## - C1 - Contexto
 ![C1 - contexto](https://github.com/bened18/sbgameshop/assets/37964425/d8f0cc7d-5ca2-4af0-afbe-b462c65cba91)
@@ -41,5 +41,11 @@ El alcance del proyecto abarca el diseño y desarrollo de una plataforma intuiti
 ## - C2 - Contenedores
 ![C2 - Contenedores](https://github.com/bened18/sbgameshop/assets/37964425/1a0b8355-7b0c-4c4b-9c11-d762c3037e3d)
 
-#5. Lo que se viene a futuro
+# 5. Ejecución
+- Acceder a la pagina principal donde verá productos disponibles: sbgameshop/products
+- Acceder al registro de la pagina: sbgameshop/singup
+- Acceder al singin de la pagina: sbgameshop/singin
+- Acceder al carrito de compras: sbgameshop/shippingcart
+
+# 6. Lo que se viene a futuro
 La aplicación se construirá utilizando el marco de desarrollo Django y se desplegará inicialmente utilizando la base de datos SQLite3, con una futura migración a PostgreSQL.
