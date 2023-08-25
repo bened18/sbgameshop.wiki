@@ -1,0 +1,35 @@
+# 1. Logo equipo
+![SBGAMESHOP LOGO](https://github.com/bened18/sbgameshop/assets/37964425/05f598b9-1c45-4b04-8a9d-b140f6096edf)
+
+# 2. Modelo verbal definitivo
+Proyecto SBGAMESHOP: Plataforma de Comercio Electrónico para Productos de Videojuegos
+
+### Descripción: 
+El proyecto SBGAMESHOP tiene como objetivo desarrollar una aplicación web de comercio electrónico que permita a los usuarios explorar y adquirir una amplia gama de productos relacionados con videojuegos, como consolas, controles, videojuegos y accesorios. La aplicación se construirá utilizando el marco de desarrollo Django y se desplegará inicialmente utilizando la base de datos SQLite, con una futura migración a PostgreSQL. 
+
+### Alcance del Proyecto: 
+El alcance del proyecto abarca el diseño y desarrollo de una plataforma intuitiva y fácil de usar que brinde a los usuarios una experiencia de compra en línea similar a la de reconocidas plataformas como Amazon y Mercado Libre. Los usuarios podrán navegar por la tienda y visualizar todos los productos disponibles sin necesidad de registro. Una vez registrados, podrán agregar productos a un carrito de compras, gestionar su carrito y realizar pedidos. El proyecto se centrará en la funcionalidad esencial de compra y gestión de pedidos, dejando espacio para futuras expansiones y mejoras. 
+
+### Actores Involucrados: 
+- Usuarios: Personas que visitan la plataforma para explorar los productos disponibles. Pueden registrarse para acceder a características adicionales, como la gestión del carrito y el historial de pedidos. 
+- Clientes: Personas ya registradas que visitan la plataforma para comprar productos de videojuegos.  
+- Administradores: Usuarios con permisos especiales que administran el contenido de la plataforma. Pueden agregar, editar y eliminar productos, gestionar pedidos y realizar tareas de mantenimiento. 
+
+### Beneficios de la Propuesta: 
+1.	Experiencia de Compra Simplificada: SBGAMESHOP brindará a los aficionados a los videojuegos una plataforma centralizada para adquirir productos relacionados, eliminando la necesidad de buscar en múltiples tiendas físicas o en línea. 
+2.	Acceso Personalizado: La opción de registro permitirá a los clientes guardar sus detalles de envío, revisar su historial de pedidos y administrar su carrito de compras de manera conveniente. 
+3.	Aprendizaje de Django: El proyecto servirá como una oportunidad de aprendizaje para el desarrollo web utilizando Django, permitiendo a los participantes familiarizarse con los conceptos clave de la programación web y la interacción con bases de datos. 
+4.	Potencial de Escalabilidad: Aunque se inicia como un proyecto educativo, SBGAMESHOP puede crecer con el tiempo agregando características como reseñas de productos, integración de pagos en línea y recomendaciones personalizadas. 
+
+# 3. Diagrama de clases
+![Class Diagram](https://github.com/bened18/sbgameshop/assets/37964425/003da44e-33d7-464d-ac31-56dc07a7c84a)
+
+#4. Diagramas de arquitectura
+
+## - C1 - Contexto
+![C1 - contexto](https://github.com/bened18/sbgameshop/assets/37964425/d8f0cc7d-5ca2-4af0-afbe-b462c65cba91)
+
+
+## - C2 - Contenedores
+![C2 - Contenedores](https://github.com/bened18/sbgameshop/assets/37964425/1a0b8355-7b0c-4c4b-9c11-d762c3037e3d)
+
