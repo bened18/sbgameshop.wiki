@@ -30,16 +30,15 @@ El alcance del proyecto abarca el diseño y desarrollo de una plataforma intuiti
 4.	Potencial de Escalabilidad: Aunque se inicia como un proyecto educativo, SBGAMESHOP puede crecer con el tiempo agregando características como reseñas de productos, integración de pagos en línea y recomendaciones personalizadas. 
 
 # 3. Diagrama de clases
-![Class Diagram](https://github.com/bened18/sbgameshop/assets/37964425/003da44e-33d7-464d-ac31-56dc07a7c84a)
+![final class diagram](https://github.com/bened18/sbgameshop/assets/37964425/c28ef7d6-7cef-4de3-b191-ab7668f7317b)
 
 # 4. Diagramas de arquitectura
 
 ## - C1 - Contexto
-![C1 - contexto](https://github.com/bened18/sbgameshop/assets/37964425/d8f0cc7d-5ca2-4af0-afbe-b462c65cba91)
-
+![final C1 - Contexto](https://github.com/bened18/sbgameshop/assets/37964425/903880e4-687b-49a5-9ea5-2b674708e4a3)
 
 ## - C2 - Contenedores
-![C2 - Contenedores](https://github.com/bened18/sbgameshop/assets/37964425/1a0b8355-7b0c-4c4b-9c11-d762c3037e3d)
+![final C2 - Contenedores](https://github.com/bened18/sbgameshop/assets/37964425/ce24b0cf-135a-47b9-b867-9fbdf95825c5)
 
 # 5. Ejecución
 - Acceder a la pagina principal donde verá productos disponibles: sbgameshop/products
